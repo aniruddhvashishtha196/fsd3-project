@@ -1,10 +1,14 @@
 # 🎓 Student Management System
 
-\<p align="center">   \<strong>A Modern Full-Stack Web Application for Efficient Student Record Management\</strong> \</p>
+### A Modern Full-Stack Web Application for Efficient Student Record Management
 
-\<p align="center">   \<a href="[https://student-management-frontend-ejjx.onrender.com](https://student-management-frontend-ejjx.onrender.com)">🌐 Live Application\</a> •   \<a href="[https://student-management-backend-bl4k.onrender.com](https://student-management-backend-bl4k.onrender.com)">⚙️ Backend API\</a> •   \<a href="[https://student-management-backend-bl4k.onrender.com/health](https://student-management-backend-bl4k.onrender.com/health)">💚 API Health\</a> \</p>
+[🌐 Live Application](https://student-management-frontend-ejjx.onrender.com) | [⚙️ Backend API](https://student-management-backend-bl4k.onrender.com) | [💚 API Health](https://student-management-backend-bl4k.onrender.com/health)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Frontend-React-blue?logo=react](https://img.shields.io/badge/Frontend-React-blue?logo=react)" />   \<img src="[https://img.shields.io/badge/Backend-Node.js-green?logo=nodedotjs](https://img.shields.io/badge/Backend-Node.js-green?logo=nodedotjs)" />   \<img src="[https://img.shields.io/badge/Database-MongoDB-darkgreen?logo=mongodb](https://img.shields.io/badge/Database-MongoDB-darkgreen?logo=mongodb)" />   \<img src="[https://img.shields.io/badge/Deployment-Render-purple?logo=render](https://img.shields.io/badge/Deployment-Render-purple?logo=render)" />   \<img src="[https://img.shields.io/badge/Status-Live-brightgreen](https://img.shields.io/badge/Status-Live-brightgreen)" /> \</p>
+![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
+![Node.js](https://img.shields.io/badge/Backend-Node.js-green?logo=nodedotjs)
+![MongoDB](https://img.shields.io/badge/Database-MongoDB-darkgreen?logo=mongodb)
+![Render](https://img.shields.io/badge/Deployment-Render-purple?logo=render)
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
 ---
 
@@ -12,30 +16,28 @@
 
 The **Student Management System** is a full-stack web application designed to simplify and streamline student record management.
 
-Built with a modern technology stack, it provides an interactive frontend, a RESTful backend, and a MongoDB database to manage student information efficiently.
-
-The application follows a modular architecture, separating frontend presentation, backend business logic, and database operations.
+Built using modern web technologies, this application combines an interactive React frontend, a Node.js and Express backend, and MongoDB database integration to provide an efficient student management experience.
 
 ## 🌐 Live Demo
 
-| Component               | Live Link                                                                   |
-| ----------------------- | --------------------------------------------------------------------------- |
-| 🌍 Frontend Application | [Launch Website](https://student-management-frontend-ejjx.onrender.com)     |
-| ⚙️ Backend API          | [Open API](https://student-management-backend-bl4k.onrender.com)            |
-| 💚 Database Health      | [Check Status](https://student-management-backend-bl4k.onrender.com/health) |
+| Component | Live Link |
+|---|---|
+| 🌍 Frontend Application | [Launch Website](https://student-management-frontend-ejjx.onrender.com) |
+| ⚙️ Backend API | [Open API](https://student-management-backend-bl4k.onrender.com) |
+| 💚 Database Health | [Check Status](https://student-management-backend-bl4k.onrender.com/health) |
 
 ## 🚀 Key Features
 
-| Feature                  | Description                                |
-| ------------------------ | ------------------------------------------ |
-| 📊 Dashboard             | Overview of student records and statistics |
-| ➕ Add Students           | Register new student information           |
-| 📋 Student Directory     | View and manage student records            |
-| ✏️ Update Records        | Edit existing student details              |
-| 🗑️ Delete Records       | Remove student entries                     |
-| 🗄️ Database Integration | Persistent storage using MongoDB           |
-| 🔗 REST API              | Communication between frontend and backend |
-| 📱 Responsive UI         | Modern and user-friendly interface         |
+| Feature | Description |
+|---|---|
+| 📊 Dashboard | Overview of student records and statistics |
+| ➕ Add Students | Register new student information |
+| 📋 Student Directory | View and manage student records |
+| ✏️ Update Records | Edit existing student details |
+| 🗑️ Delete Records | Remove student entries |
+| 🗄️ Database Integration | Persistent storage using MongoDB |
+| 🔗 REST API | Communication between frontend and backend |
+| 📱 Responsive UI | Modern and user-friendly interface |
 
 ## 🧰 Technology Stack
 
@@ -65,24 +67,24 @@ The application follows a modular architecture, separating frontend presentation
 ## 🏗️ Project Architecture
 
 ```text
-                    USER
-                      |
-                      ▼
-             REACT FRONTEND
-                (Vite)
-                      |
-                      ▼
-                REST API
-                      |
-                      ▼
-             EXPRESS BACKEND
-                (Node.js)
-                      |
-                      ▼
-               MONGOOSE
-                      |
-                      ▼
-                MONGODB
+                       USER
+                         |
+                         ▼
+                 REACT FRONTEND
+                    (Vite)
+                         |
+                         ▼
+                     REST API
+                         |
+                         ▼
+                 EXPRESS BACKEND
+                   (Node.js)
+                         |
+                         ▼
+                    MONGOOSE
+                         |
+                         ▼
+                     MONGODB
 ```
 
 ## 📂 Folder Structure
@@ -131,7 +133,9 @@ git clone https://github.com/aniruddhvashishtha196/fsd3-project.git
 cd fsd3-project
 ```
 
-### 2. Configure the Backend
+### 2. Backend Setup
+
+Navigate to the backend directory:
 
 ```bash
 cd backend
@@ -147,19 +151,19 @@ NODE_ENV=development
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-Start the backend server:
+Start the backend development server:
 
 ```bash
 npm run dev
 ```
 
-Backend URL:
+Backend runs at:
 
 `http://localhost:5000`
 
-### 3. Configure the Frontend
+### 3. Frontend Setup
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd frontend
@@ -172,13 +176,13 @@ Create a `.env` file inside the `frontend` directory:
 VITE_API_BASE_URL=http://localhost:5000/api
 ```
 
-Start the frontend:
+Start the frontend development server:
 
 ```bash
 npm run dev
 ```
 
-Frontend URL:
+Frontend runs at:
 
 `http://localhost:5173`
 
@@ -190,86 +194,21 @@ Frontend URL:
 https://student-management-backend-bl4k.onrender.com
 ```
 
-| HTTP Method | Endpoint            | Function              |
-| ----------- | ------------------- | --------------------- |
-| GET         | `/`                 | API status            |
-| GET         | `/health`           | Database health       |
-| GET         | `/api/students`     | Retrieve all students |
-| GET         | `/api/students/:id` | Retrieve a student    |
-| POST        | `/api/students`     | Create a student      |
-| PUT         | `/api/students/:id` | Update a student      |
-| DELETE      | `/api/students/:id` | Delete a student      |
+| HTTP Method | Endpoint | Function |
+|---|---|---|
+| GET | `/` | API status |
+| GET | `/health` | Database health |
+| GET | `/api/students` | Retrieve all students |
+| GET | `/api/students/:id` | Retrieve a student |
+| POST | `/api/students` | Create a student |
+| PUT | `/api/students/:id` | Update a student |
+| DELETE | `/api/students/:id` | Delete a student |
 
 ## ☁️ Deployment Configuration
 
 The application is deployed using two independent Render services connected to the same GitHub repository.
 
-### Frontend — Static Site
+### 🎨 Frontend — Render Static Site
 
-| Configuration     | Value                          |
-| ----------------- | ------------------------------ |
-| Service Type      | Static Site                    |
-| Root Directory    | `frontend`                     |
-| Build Command     | `npm install && npm run build` |
-| Publish Directory | `dist`                         |
-
-Environment variable:
-
-```env
-VITE_API_BASE_URL=https://student-management-backend-bl4k.onrender.com/api
-```
-
-### Backend — Web Service
-
-| Configuration  | Value         |
-| -------------- | ------------- |
-| Service Type   | Web Service   |
-| Root Directory | `backend`     |
-| Build Command  | `npm install` |
-| Start Command  | `npm start`   |
-
-Environment variables:
-
-```env
-MONGO_URI=your_mongodb_connection_string
-NODE_ENV=production
-CLIENT_ORIGIN=https://student-management-frontend-ejjx.onrender.com
-```
-
-**Note:** Render automatically assigns the backend `PORT` environment variable.
-
-### React Router Configuration
-
-Configure the following rewrite rule in Render → Frontend → Redirects/Rewrites:
-
-| Source | Destination   | Action  |
-| ------ | ------------- | ------- |
-| `/*`   | `/index.html` | Rewrite |
-
-## 🔐 Security Practices
-
-- Sensitive credentials are stored in environment variables.
-- `.env` files are excluded from Git tracking.
-- MongoDB credentials should never be exposed publicly.
-- CORS restricts access to the configured frontend origin.
-- Frontend environment variables must not contain private secrets.
-
-## 👨‍💻 Developer
-
-\<p align="center">
-&#x20; \<strong>Aniruddh Vashishtha\</strong>\<br/>
-&#x20; Full-Stack Web Development Project
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/aniruddhvashishtha196](https://github.com/aniruddhvashishtha196)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-black?logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-black?logo=github)" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<strong>🎓 Student Management System\</strong>\<br/>
-&#x20; Built with React • Node.js • Express • MongoDB
-&#x20; \<br/>
-&#x20; \<em>Designed to make student record management simpler and smarter.\</em>
-\</p>
+| Configuration | Value |
+|---|---|
